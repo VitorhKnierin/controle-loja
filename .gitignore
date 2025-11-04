@@ -1,0 +1,60 @@
+# ── Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ── Dependências / builds
+node_modules/
+dist/
+dist-ssr/
+*.tgz
+*.zip
+
+# ── Vite / bundlers
+.vite/
+.cache/
+.parcel-cache/
+
+# ── Ambiente / segredos
+.env*
+!.env.example
+*.local
+
+# ── Firebase
+.firebase/
+firebase-debug*.log
+
+# ── Testes/coverage
+coverage/
+.nyc_output/
+
+# ── Linters & tools
+.eslintcache
+.stylelintcache
+
+# ── Editores / SO
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ── Storybook / docs (se usar)
+.out/
+storybook-static/
+
+# ── Monorepo / builders (se usar)
+.turbo/
+.pnpm-store/
+
+# ── Artefatos sensíveis de mídia (ex.: screenshots de chaves)
+*key*cloudinary*.png
+*secret*.* 

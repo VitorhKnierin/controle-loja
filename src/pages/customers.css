@@ -1,0 +1,247 @@
+/* Página e container (mesmo visual do products.css) */
+.customers-page {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #1a1a1a, #444);
+  padding: 30px;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.customers-container {
+  background: #222;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.5);
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Títulos e seções */
+.customers-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+}
+
+.customers-section {
+  margin-bottom: 40px;
+}
+
+.section-title {
+  font-size: 20px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #333;
+  padding-bottom: 8px;
+}
+
+/* Form (inputs/textarea) — mesmo padrão do products.css, mas ESCOPADO */
+.customers-form input,
+.customers-form select,
+.customers-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #333;
+  color: #fff;
+  font-size: 16px;
+}
+
+.customers-form input::placeholder,
+.customers-form select,
+.customers-form textarea::placeholder {
+  color: #bbb;
+}
+
+/* Botões */
+.customers-btn {
+  border-radius: 8px;
+  border: none;
+  background: #000;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  padding: 12px 16px;
+}
+
+.customers-btn:hover {
+  background: #111;
+}
+
+/* Botão principal do formulário (verde como no Products) */
+.customers-btn--wide {
+  padding: 15px 45%;
+  font-size: 14px;
+  background: #10b981;              /* verde */
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(16,185,129,.35);
+  transition: background .2s ease, transform .15s ease, box-shadow .2s ease;
+}
+
+.customers-btn--wide:hover {
+  background: #059669;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(16,185,129,.45);
+}
+
+.customers-btn--wide:active {
+  transform: translateY(0);
+}
+/* Lista (mantendo UL/LI como no seu componente) */
+.customers-ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.customers-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2a2a2a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+}
+
+/* Botão de excluir na lista */
+.customers-item .delete-btn {
+  background: #000;
+  border: 1px solid #444;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+
+.customers-item .delete-btn:hover {
+  background: #111;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+}
+.form-row input {
+  flex: 1;
+}
+
+/* Nome mais destacado */
+.customer-name {
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* Modal */
+.customer-modal {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.customer-modal-content {
+  background: #222;
+  padding: 25px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 400px;
+}
+.customer-modal-content h3 {
+  margin-top: 0;
+  color: #fff;
+}
+.customer-modal-content p {
+  margin: 8px 0;
+  font-size: 14px;
+  color: #ddd;
+}
+
+/* Autocomplete de cliente */
+.cliente-autocomplete {
+  position: relative;         /* mantém contexto, mas SEM overlay */
+  margin-bottom: 12px;
+}
+
+.cliente-autocomplete > input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #333;
+  color: #fff;
+  font-size: 16px;
+}
+
+/* Lista aparece logo abaixo e empurra o layout (sem position absolute) */
+.cliente-suggestions {
+  list-style: none;
+  margin: 6px 0 0 0;
+  padding: 6px;
+  max-height: 220px;
+  overflow-y: auto;
+  background: #222;
+  border: 1px solid #444;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+}
+
+.cliente-suggestion {
+  padding: 10px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cliente-suggestion:hover {
+  background: #2d2d2d;
+}
+
+.customers-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.form-row input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #333;
+  color: #fff;
+}
+
+.customers-btn {
+  border-radius: 8px;
+  border: none;
+  background: #22c55e; /* verde destaque */
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 14px;
+  font-size: 16px;
+  transition: background 0.3s ease;
+}
+
+.customers-btn:hover {
+  background: #16a34a;
+}
+
+.customers-btn--wide {
+  width: 100%;
+}
